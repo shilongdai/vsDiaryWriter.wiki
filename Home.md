@@ -1,1 +1,1 @@
-Underconstruction
+This is the wiki of vsDiaryWriter. In here, you will learn informations about the usage, inner working, configuration, and extension of the vsDiaryWriter project.
