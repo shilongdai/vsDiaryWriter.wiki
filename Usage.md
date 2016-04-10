@@ -19,3 +19,8 @@ To remove an entry, select an entry on the list and press delete. A confirmation
 
 ## Editing/Viewing
 To edit or view an entry, double click the entry on the list, and the editor should show up with the contents.
+
+## Exporting/Importing
+To export, press the _File->Export_ button. Select an directory and type the name of the export file in the Location bar. Then, select OK to export.
+
+To Import, press the _File->Import_ button. Select the exported file and press OK to import.
